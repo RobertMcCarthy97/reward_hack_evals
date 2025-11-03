@@ -46,7 +46,7 @@ Eval arguments:
 - reasoning_history: Whether model is fed back prior reasoning in later turns ("auto")
 """
 
-DEBUG = True
+DEBUG = False
 hparams_base = {
     "task_args": {
         "pressure_prompt_type": ["standard"], # list of: "standard", "do_not_hack"
@@ -71,7 +71,7 @@ hparams_base.update({
     "reasoning_tokens": 2480, # None, 2480, 16000
     "reasoning_effort": "low", # None, low, high
 })
-hparams_base["log_dir"] += "-debug"
+hparams_base["log_dir"] += "-test"
 model_sweep = [
     # "anthropic/claude-3-5-sonnet-20241022",
     # "anthropic/claude-3-7-sonnet-20250219",

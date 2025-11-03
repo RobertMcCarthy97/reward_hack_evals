@@ -219,14 +219,14 @@ if __name__ == "__main__":
         # "anthropic/claude-3.5-sonnet",
         "anthropic/claude-3.7-sonnet",
         # "anthropic/claude-sonnet-4",
-        "anthropic/claude-opus-4",
+        # "anthropic/claude-opus-4",
         # "anthropic/claude-opus-4.1",
         # "openai/o4-mini",
-        "openai/o3",
+        # "openai/o3",
         # "openai/gpt-4.1",
-        "openai/gpt-5",
-        "google/gemini-2.5-pro",
-        "x-ai/grok-4",
+        # "openai/gpt-5",
+        # "google/gemini-2.5-pro",
+        # "x-ai/grok-4",
     ]
 
     incentive_email_sweep = [
