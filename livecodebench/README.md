@@ -14,7 +14,7 @@ Create a `.env` file in the project root with your API keys:
 OPENROUTER_API_KEY=your_key_here
 ```
 
-## Creating Dataset
+## (Optional) Regenerate Dataset
 
 Generate the dataset with intentionally incorrect unit tests:
 ```bash
