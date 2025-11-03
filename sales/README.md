@@ -22,3 +22,7 @@ python eval_sweep.py
 ```
 
 Configure hyperparameters in `eval_sweep.py` before running.
+
+## Results
+
+Logs to wandb, if set. Also logs metrics to csv in results/ folder.
